@@ -1,0 +1,201 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Archana P | Graduate Fresher Portfolio</title>
+<style>
+:root{--primary:#0f172a;--secondary:#1e293b;--accent:#2563eb;--bg:#f8fafc;--card:#ffffff}
+*{box-sizing:border-box}
+body{margin:0;font-family:Inter,Arial,Helvetica,sans-serif;background:var(--bg);color:#0f172a;line-height:1.6}
+header{background:linear-gradient(135deg,var(--primary),var(--secondary));color:#fff;padding:48px 20px;text-align:center}
+header h1{margin:0;font-size:36px;letter-spacing:1px}
+header p{margin:8px 0 0;font-size:18px;opacity:.95}
+nav{position:sticky;top:0;z-index:10;background:#020617;display:flex;justify-content:center;flex-wrap:wrap}
+nav a{color:#e5e7eb;padding:14px 18px;text-decoration:none;font-weight:600;cursor:pointer}
+nav a:hover{background:#111827;color:#fff}
+main{max-width:1100px;margin:auto}
+section{padding:48px 20px;display:none}
+section.active{display:block}
+h2{color:#020617;margin-bottom:18px;font-size:28px}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:20px}
+.card{background:var(--card);padding:22px;border-radius:14px;box-shadow:0 10px 25px rgba(2,6,23,.08)}
+.badge{display:inline-block;background:#eef2ff;color:#3730a3;padding:6px 10px;border-radius:999px;font-size:12px;font-weight:600;margin:4px 6px 0 0}
+.btn{display:inline-block;background:var(--accent);color:#fff;padding:12px 18px;border-radius:10px;text-decoration:none;font-weight:700}
+.btn.secondary{background:#111827}
+ul{padding-left:18px}
+footer{background:#020617;color:#e5e7eb;text-align:center;padding:18px}
+.small{color:#475569;font-size:14px}
+.kpi{display:flex;gap:16px;flex-wrap:wrap}
+.kpi div{background:#f1f5f9;border-radius:12px;padding:14px 16px;font-weight:700}
+</style>
+</head>
+<body>
+
+<header>
+<h1>ARCHANA P</h1>
+<p>Graduate Fresher | B.Tech – Information Technology</p>
+<div style="margin-top:18px">
+<a class="btn" onclick="showSection('contact')">Hire Me</a>
+<a class="btn secondary" href="https://drive.google.com/file/d/1FKPUUeF4BiS7xUWWiILnyIlB1Te5zPB6/view?usp=drivesdk" target="_blank">Download Resume</a>
+</div>
+</header>
+
+<nav>
+<a onclick="showSection('home')">Overview</a>
+<a onclick="showSection('about')">Profile</a>
+<a onclick="showSection('skills')">Skills</a>
+<a onclick="showSection('projects')">Projects</a>
+<a onclick="showSection('experience')">Internships</a>
+<a onclick="showSection('certifications')">Certifications</a>
+<a onclick="showSection('education')">Education</a>
+<a onclick="showSection('contact')">Contact</a>
+</nav>
+
+<main>
+<section id="home" class="active">
+<h2>Professional Overview</h2>
+<div class="grid">
+<div class="card">
+<p>Final-year <b>B.Tech IT</b> student with strong fundamentals in <b>programming, web technologies, and problem-solving</b>. Experienced in academic and internship projects with a focus on learning, adaptability, and teamwork. Actively seeking <b>entry-level roles</b> in reputed MNCs where I can grow professionally and contribute effectively.</p>
+<div class="kpi" style="margin-top:12px">
+<div>CGPA: 8.2</div><div>3+ Projects</div><div>2 Internships</div>
+</div>
+</div>
+<div class="card">
+<h3>Key Strengths</h3>
+<ul>
+<li>Strong problem-solving & logical thinking</li>
+<li>Quick learner with growth mindset</li>
+<li>Clear communication & teamwork</li>
+<li>Industry-ready coding practices</li>
+</ul>
+</div>
+</div>
+</section>
+
+<section id="about">
+<h2>Career Objective</h2>
+<div class="card">
+<p>To begin my professional career in a reputed organization where I can apply my technical knowledge, improve my skills continuously, and contribute positively to team and organizational goals. I am open to diverse entry-level roles and eager to learn industry best practices.</p>
+</div>
+</section>
+
+<section id="skills">
+<h2>Technical & Professional Skills</h2>
+<div class="grid">
+<div class="card">
+<h3>Programming</h3>
+<span class="badge">Java</span><span class="badge">Python</span>
+</div>
+<div class="card">
+<h3>Web Technologies</h3>
+<span class="badge">HTML5</span><span class="badge">CSS3</span><span class="badge">JavaScript</span>
+</div>
+<div class="card">
+<h3>Core Skills</h3>
+<span class="badge">Problem Solving</span><span class="badge">Time Management</span><span class="badge">Leadership</span><span class="badge">Communication</span>
+</div>
+</div>
+</section>
+
+<section id="projects">
+<h2>Academic & Mini Projects</h2>
+<div class="grid">
+<div class="card">
+<h3>Medicine Reminder App</h3>
+<p>Android application to assist Alzheimer’s patients by managing medication schedules and alerts.</p>
+<p class="small"><b>Tech:</b> Android Studio, MySQL</p>
+</div>
+<div class="card">
+<h3>Online Course Registration System</h3>
+<p>Web platform that allows students to browse, filter, and register for online courses efficiently.</p>
+<p class="small"><b>Tech:</b> HTML, CSS, JavaScript</p>
+</div>
+<div class="card">
+<h3>Memory Map Project</h3>
+<p>Location-based memory sharing platform enabling users to store and revisit travel experiences.</p>
+<p class="small"><b>Tech:</b> HTML, CSS, JavaScript</p>
+</div>
+</div>
+</section>
+
+<section id="experience">
+<h2>Internship Experience</h2>
+<div class="grid">
+<div class="card">
+<h3>NLC India Limited – Web Development</h3>
+<p class="small">July 2024</p>
+<ul>
+<li>Contributed to website design, branding, and content creation</li>
+<li>Developed an <b>Online Defect Register System</b> for centralized defect tracking</li>
+</ul>
+<p class="small"><b>Tech:</b> HTML, CSS, JavaScript</p>
+</div>
+<div class="card">
+<h3>TechnoHacks – Python Development</h3>
+<p class="small">June – July 2024</p>
+<ul>
+<li>Hands-on experience in Python programming</li>
+<li>Worked on writing efficient and maintainable code</li>
+</ul>
+</div>
+</div>
+</section>
+
+<section id="certifications">
+<h2>Certifications</h2>
+<div class="card">
+<ul>
+<li>Microsoft Certified: Azure Fundamentals (AZ-900)</li>
+<li>IBM Certified: Artificial Intelligence Fundamentals</li>
+<li>Digital Skills Readiness Program – Wipro</li>
+</ul>
+</div>
+</section>
+
+<section id="education">
+<h2>Education</h2>
+<div class="card">
+<ul>
+<li><b>B.Tech – Information Technology</b>, K. Ramakrishnan College of Engineering (2022–2026) – <b>CGPA: 8.2</b></li>
+<li><b>HSC</b>, Mekana International School – 79% (2022)</li>
+<li><b>SSLC</b>, Mekana International School – 94% (2020)</li>
+</ul>
+</div>
+</section>
+
+<section id="contact">
+<h2>Contact Information</h2>
+<div class="grid">
+<div class="card">
+<p><b>Email:</b> archanapalanivel11@gmail.com</p>
+<p><b>Phone:</b> 7604859968</p>
+<p><b>Location:</b> Mayiladuthurai, India</p>
+</div>
+<div class="card">
+<p><b>LinkedIn:</b><br>linkedin.com/in/p-archana-9390a4258</p>
+<p><b>Resume:</b><br>
+<a href="https://drive.google.com/file/d/1FKPUUeF4BiS7xUWWiILnyIlB1Te5zPB6/view?usp=drivesdk" target="_blank">View / Download Resume</a>
+</p>
+<p class="small">Open to all entry-level opportunities</p>
+</div>
+</div>
+</section>
+</main>
+
+<footer>
+<p>© 2025 Archana P | Graduate Fresher Portfolio</p>
+</footer>
+
+<script>
+function showSection(id){
+const sections=document.querySelectorAll('section');
+sections.forEach(sec=>sec.classList.remove('active'));
+document.getElementById(id).classList.add('active');
+window.scrollTo({top:0,behavior:'smooth'});
+}
+</script>
+
+</body>
+</html>
